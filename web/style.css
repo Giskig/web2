@@ -1,0 +1,6 @@
+
+body { font-family: Arial; max-width: 100%; margin: 0 auto; padding: 20px; }
+.header { background: #a17fa2; color: white; padding: 15px; margin-bottom: 20px; }
+.menu a { color: white; margin: 0 10px; text-decoration: none; }
+.error { color: red; }
+.success { color: green; }
